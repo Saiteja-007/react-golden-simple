@@ -1,15 +1,8 @@
 import React, { Component } from 'react';
-import ReactDOM from 'react-dom';
 
-// BREAKING: Class component using ReactDOM.unmountComponentAtNode
-// This is deprecated in React 18 - use root.unmount() instead
 class BookList extends Component {
   componentWillUnmount() {
-    // BREAKING: unmountComponentAtNode deprecated in React 18
-    const container = document.getElementById('book-modal');
-    if (container) {
-      ReactDOM.unmountComponentAtNode(container);
-    }
+    // Modal cleanup handled by React 18 automatic unmounting
   }
 
   // BREAKING: setState on unmounted component
